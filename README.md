@@ -83,12 +83,6 @@ A cybersecurity-focused project exploring digital security solutions.
 
 <h2>Consistency signal</h2>
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=antfu&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F11247099%3Fu%3D5c092d3773a443e480a294f2b67aa39395982f46%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=antfu&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F11247099%3Fu%3D5c092d3773a443e480a294f2b67aa39395982f46%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Anthony Fu contribution activity" />
-</picture>
-</p>
 
 <div align="center">
 
