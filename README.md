@@ -25,19 +25,6 @@
 - 💻 Shipping software projects and experimenting with new tech
 - 🎯 Mission: turn innovative ideas into real-world solutions
 
-```bash
-$ whoami
-  sumit mahtha — aspiring AI/ML engineer · India
-
-$ cat stack.txt
-  python · fastapi · postgres · typescript · sql
-  pytorch · tensorflow · scikit-learn · matplotlib
-  git · github
-
-$ echo $NOW_LEARNING
-  advanced ML · generative AI · LLMs · computer vision
-```
-
 ---
 
 ## ⚡ Tech Arsenal
@@ -68,22 +55,6 @@ $ echo $NOW_LEARNING
 <tr>
 <td width="33%" valign="top">
 
-### 🧮 CALCURA
-**Smart Calculator**
-
-A desktop calculator focused on a smart, modern calculation experience.
-
-</td>
-<td width="34%" valign="top">
-
-### ♻️ SMART WASTE PREDICTION
-**Intelligent Waste Management**
-
-Waste prediction · waste identification · route optimization
-
-</td>
-<td width="33%" valign="top">
-
 ### 🛡️ CYBERGUARD
 **Security Project**
 
@@ -109,20 +80,6 @@ A cybersecurity-focused project exploring digital security solutions.
 <img src="https://github-contributor-stats.vercel.app/api?username=sumitmahtha&limit=5&theme=gruvbox&combine_all_yearly_contributions=true" />
 
 </div>
-
----
-
-## 🎯 Current Mission
-
-- [x] Build CALCURA
-- [x] Complete Smart Waste Prediction Project
-- [x] Build CyberGuard
-- [ ] Explore advanced Machine Learning
-- [ ] Build advanced AI applications
-- [ ] Explore Generative AI and LLMs
-- [ ] Build impactful real-world projects
-
----
 
 <div align="center">
 
