@@ -47,43 +47,6 @@
 
 </div>
 
----
-
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-### 🛡️ CYBERGUARD
-**Security Project**
-
-A cybersecurity-focused project exploring digital security solutions.
-
-</td>
-</tr>
-</table>
-
----
-
-## 📊 GitHub Telemetry
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.shion.dev/api?username=sumitmahtha&show_icons=true&include_all_commits=false&count_private=false&bg_color=0d1117&title_color=00e676&text_color=c9d1d9&icon_color=00e676&border_color=17403a" />
-<img height="180" src="https://github-readme-stats.shion.dev/api/top-langs/?username=sumitmahtha&layout=compact&bg_color=0d1117&title_color=00e676&text_color=c9d1d9&border_color=17403a" />
-
-<img src="https://streak-stats.demolab.com/?user=sumitmahtha&background=0d1117&ring=00e676&fire=ff4081&currStreakLabel=00e676&sideLabels=8b949e&currStreakNum=ffffff&sideNums=ffffff&dates=6e7b8b&stroke=17403a&border=17403a" />
-
-<img src="https://github-profile-trophy.vercel.app/?username=sumitmahtha&theme=onedark&no-frame=true&no-bg=true&margin-w=6" />
-
-<img src="https://github-contributor-stats.vercel.app/api?username=sumitmahtha&limit=5&theme=gruvbox&combine_all_yearly_contributions=true" />
-
-</div>
-
-<h2>Consistency signal</h2>
-
-
 <div align="center">
 
 > *"Great things are built one line of code at a time."*
