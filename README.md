@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:060a14,50:00c853,100:060a14&height=230&section=header&text=SUMIT%20MAHTHA&fontColor=e6edf3&fontSize=58&fontAlignY=42&desc=AI%2FML%20Engineer%20%7C%20Software%20Engineer&descSize=18&descAlignY=64&animation=fadeIn" width="100%" alt="banner" />
 
 <a href="https://github.com/sumitmahtha">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=900&color=00E676&center=true&vCenter=true&width=720&height=44&lines=%3E+LEARN.+BUILD.+INNOVATE.+REPEAT.;%3E+TRAINING+NEURAL+NETWORKS...;%3E+SHIPPING+REAL+PROJECTS...;%3E+PLAYER+1+READY+%E2%96%88" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=900&color=00E676&center=true&vCenter=true&width=720&height=44&lines=%3E+LEARN.+BUILD.+INNOVATE.+REPEAT.;%3E+DO+ANYTHINGS...;%3E+SHIPPING+REAL+PROJECTS...;%3E+PLAYER+1+READY+%E2%96%88" alt="typing" />
 </a>
 
 <br/>
